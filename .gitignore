@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.ipynb_checkpoints/
+
+data/raw/*
+data/staging/*
+data/processed/*
+
+*.log
+.DS_Store
